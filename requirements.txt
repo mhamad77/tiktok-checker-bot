@@ -1,0 +1,10 @@
+requests
+urllib3
+httpx
+user_agent
+pyTelegramBotAPI
+beautifulsoup4
+cfonts
+pycryptodome
+# Note: MedoSigner and ms4 appear to be custom local modules or private packages.
+# They are not available on PyPI. You must ensure they are in the repo if needed.
